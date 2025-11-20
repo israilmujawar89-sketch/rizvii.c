@@ -1,1 +1,0 @@
-# rizvii.c
